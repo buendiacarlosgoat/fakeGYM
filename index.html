@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>体育场馆预订系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="notch"></div>
+    <div class="status-bar">
+        <span class="time" id="time">18:46</span>
+        <img src="cfd9ca6a5d251c5cf3b47539d97b2ad2.jpg" class="status-icon-image" alt="Status icons">
+    </div>
+    <div class="navbar">
+        <button class="back-btn" onclick="goBack()">‹</button>
+        <div class="nav-title">体育场馆预订系统</div>
+        <button class="more-btn">⋯</button>
+    </div>
+    <div class="message-list">
+        <div class="message-item">
+            <div class="message-time" id="msg-time-1">4月21日 22:09</div>
+            <div class="message-card">
+                <div class="card-header">
+                    <span class="badge">1</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-text" contenteditable="true">队，您将被自动分配到该时段的任意空闲场地。如申请时段开始后还没有候补成功，该候补预订经申请时段开始后还没有候补成功，该候补预订经费将自动退还到您账户，请谅解！场地类型：南校园新体育馆健身房，预定时间：2026-04-22 20:00</div>
+                </div>
+                <div class="card-footer">
+                    <span class="detail-link">详情 ›</span>
+                </div>
+            </div>
+        </div>
+        <div class="message-item">
+            <div class="message-time" id="msg-time-2">4月21日 22:09</div>
+            <div class="message-card">
+                <div class="card-header">
+                    <span class="title-text">您的预约已邀请</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-text" contenteditable="true">您好，根据《运动时管理办法》规定，运动时仅能本人使用，您好友已对您发起邀请共同锻炼，并平均扣除费用，请您及时到"体育场馆预定系统-我的账号-预约管理-我的邀请"中确认。场地名称：南校园一号网球场-场地2，预定时间：2026-04-22 16:00</div>
+                </div>
+                <div class="card-footer">
+                    <span class="detail-link">详情 ›</span>
+                </div>
+            </div>
+        </div>
+        <div class="message-item">
+            <div class="message-time" id="msg-time-3">4月21日 22:19</div>
+            <div class="message-card">
+                <div class="card-header">
+                    <span class="title-text">您的预约已确认</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-text" contenteditable="true">您好！您已成功预定场地。场地名称：南校园新体育馆健身房-场地1，预定时间：2026-04-24 20:00</div>
+                </div>
+                <div class="card-footer">
+                    <span class="detail-link">详情 ›</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="input-bar">
+        <button class="voice-btn">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="12" cy="12" r="4" fill="#666"/>
+                <path d="M12 8 L12 8 A4 4 0 0 0 12 16" stroke="#666" stroke-width="2" fill="none"/>
+                <path d="M12 6 L12 6 A6 6 0 0 0 12 18" stroke="#666" stroke-width="2" fill="none"/>
+                <path d="M12 4 L12 4 A8 8 0 0 0 12 20" stroke="#666" stroke-width="2" fill="none"/>
+            </svg>
+        </button>
+        <input type="text" class="input-field" placeholder="" />
+        <button class="smile-btn">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="8" cy="9" r="1.5" fill="#666"/>
+                <circle cx="16" cy="9" r="1.5" fill="#666"/>
+                <path d="M6 16 Q12 12 18 16" stroke="#666" stroke-width="2" fill="none"/>
+            </svg>
+        </button>
+        <button class="add-btn">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+                <line x1="12" y1="5" x2="12" y2="19" stroke="#666" stroke-width="2"/>
+                <line x1="5" y1="12" x2="19" y2="12" stroke="#666" stroke-width="2"/>
+            </svg>
+        </button>
+    </div>
+    <div class="safe-bar"></div>
+    <script src="script.js"></script>
+</body>
+</html>

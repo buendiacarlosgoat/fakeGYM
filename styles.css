@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* iPhone 12 屏幕尺寸: 390px x 844px */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+    width: 390px;
+    height: 844px;
+    margin: 0 auto;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* 刘海区域 */
+.notch {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 218px;
+    height: 30px;
+    background-color: #000000;
+    border-radius: 0 0 20px 20px;
+    z-index: 100;
+}
+
+/* 状态栏 */
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 47px 15px 8px;
+    background-color: #000000;
+    font-size: 14px;
+    position: relative;
+}
+
+.time {
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.3px;
+}
+
+.status-icon-image {
+    height: 18px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* 导航栏 */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 15px;
+    background-color: #000000;
+    border-bottom: 1px solid #333;
+}
+
+.back-btn, .more-btn {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.back-btn:hover, .more-btn:hover {
+    background-color: #333;
+    border-radius: 50%;
+}
+
+.nav-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* 消息列表 */
+.message-list {
+    flex: 1;
+    padding: 12px 15px;
+    overflow-y: auto;
+}
+
+.message-item {
+    margin-bottom: 20px;
+}
+
+.message-time {
+    text-align: center;
+    color: #666;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.message-card {
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 12px 15px;
+    border-bottom: 1px solid #333;
+    display: flex;
+    align-items: center;
+}
+
+.badge {
+    background-color: #e53935;
+    color: #ffffff;
+    font-size: 12px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.title-text {
+    font-weight: 600;
+    font-size: 15px;
+    color: #ffffff;
+}
+
+.card-content {
+    padding: 12px 15px;
+}
+
+.content-text {
+    font-size: 14px;
+    color: #cccccc;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.content-text[contenteditable="true"] {
+    outline: none;
+    min-height: 60px;
+}
+
+.card-footer {
+    padding: 10px 15px;
+    border-top: 1px solid #333;
+}
+
+.detail-link {
+    color: #888;
+    font-size: 13px;
+}
+
+/* 底部输入框 */
+.input-bar {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: #0d0d0d;
+    border-top: none;
+    gap: 12px;
+}
+
+.voice-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.smile-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.add-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    font-weight: 300;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.voice-btn:hover, .smile-btn:hover, .add-btn:hover {
+    background-color: #2a2a2a;
+}
+
+.input-field {
+    flex: 1;
+    height: 36px;
+    background-color: #2a2a2a;
+    border: none;
+    border-radius: 18px;
+    padding: 0 15px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-field::placeholder {
+    color: #666;
+}
+
+/* 底部安全条 */
+.safe-bar {
+    height: 34px;
+    background-color: #1a1a1a;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
